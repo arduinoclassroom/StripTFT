@@ -12,6 +12,6 @@ jobs:
       - uses: actions/checkout@v5
       - uses: arduino/arduino-lint-action@v3
         with:
-          # First submission to the Library Manager.
-          library-manager: submit
+          # Already listed in the Library Manager.
+          library-manager: update
           compliance: strict
